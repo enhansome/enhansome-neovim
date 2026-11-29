@@ -41,7 +41,7 @@
             "open_issues": 75,
             "owner": "folke",
             "repo": "lazy.nvim",
-            "stars": 21802,
+            "stars": 21807,
             "topics": [
               "neovim",
               "neovim-plugin",
@@ -68,7 +68,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -198,8 +198,8 @@
             "id": 1115982939,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-15T21:24:30Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T13:24:44Z",
+            "open_issues": 0,
             "owner": "zuqini",
             "repo": "zpack.nvim",
             "stars": 171,
@@ -291,7 +291,7 @@
             "open_issues": 0,
             "owner": "Imngzx",
             "repo": "resonance.nvim",
-            "stars": 21,
+            "stars": 22,
             "topics": [
               "lua",
               "neovim-plugin",
@@ -456,7 +456,7 @@
             "open_issues": 41,
             "owner": "neovim",
             "repo": "nvim-lspconfig",
-            "stars": 14024,
+            "stars": 14028,
             "topics": [
               "language-server",
               "language-server-protocol",
@@ -590,7 +590,7 @@
             "open_issues": 78,
             "owner": "stevearc",
             "repo": "aerial.nvim",
-            "stars": 2363,
+            "stars": 2365,
             "topics": [
               "lsp",
               "navigation",
@@ -645,7 +645,7 @@
             "open_issues": 24,
             "owner": "ray-x",
             "repo": "navigator.lua",
-            "stars": 1402,
+            "stars": 1403,
             "topics": [
               "diagnostics",
               "language-server-client",
@@ -725,7 +725,7 @@
             "id": 414495558,
             "language": "Lua",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T17:00:32Z",
+            "last_commit": "2026-11-29T02:01:01Z",
             "open_issues": 12,
             "owner": "b0o",
             "repo": "SchemaStore.nvim",
@@ -1078,7 +1078,7 @@
             "open_issues": 282,
             "owner": "mason-org",
             "repo": "mason.nvim",
-            "stars": 10577,
+            "stars": 10581,
             "topics": [
               "lua",
               "mason",
@@ -1132,11 +1132,11 @@
             "id": 366281389,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-28T00:21:55Z",
+            "last_commit": "2026-11-29T00:25:04Z",
             "open_issues": 21,
             "owner": "mrcjkb",
             "repo": "rustaceanvim",
-            "stars": 3182,
+            "stars": 3183,
             "topics": [
               "dap",
               "debug-adapter-protocol",
@@ -1197,7 +1197,7 @@
             "open_issues": 4,
             "owner": "mfussenegger",
             "repo": "nvim-jdtls",
-            "stars": 1498,
+            "stars": 1497,
             "topics": [
               "java",
               "lsp-client",
@@ -1266,7 +1266,7 @@
             "id": 551973341,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-28T00:12:06Z",
+            "last_commit": "2026-11-29T00:14:17Z",
             "open_issues": 21,
             "owner": "mrcjkb",
             "repo": "haskell-tools.nvim",
@@ -2001,7 +2001,7 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Jump to next/previous LSP reference for item under cursor with ]r/[r",
+            "description": "Jump to next/previous LSP reference for item under cursor with ]r/[r in Neovim",
             "homepage": null,
             "id": 845693959,
             "language": "Lua",
@@ -2036,7 +2036,7 @@
             "open_issues": 0,
             "owner": "chojs23",
             "repo": "ts-bridge",
-            "stars": 42,
+            "stars": 41,
             "topics": [
               "javascript",
               "lsp",
@@ -2294,7 +2294,7 @@
                 "open_issues": 20,
                 "owner": "folke",
                 "repo": "trouble.nvim",
-                "stars": 6962,
+                "stars": 6966,
                 "topics": [
                   "lua",
                   "neovim",
@@ -2494,7 +2494,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -2797,10 +2797,10 @@
             "language": "Lua",
             "license": "MIT",
             "last_commit": "2026-11-05T10:07:40Z",
-            "open_issues": 309,
+            "open_issues": 310,
             "owner": "hrsh7th",
             "repo": "nvim-cmp",
-            "stars": 9529,
+            "stars": 9532,
             "topics": [
               "nvim-cmp"
             ]
@@ -2845,7 +2845,7 @@
                 "id": 882598783,
                 "language": "Lua",
                 "license": "MIT",
-                "last_commit": "2026-11-28T19:46:25Z",
+                "last_commit": "2026-11-29T18:03:23Z",
                 "open_issues": 1,
                 "owner": "mikavilpas",
                 "repo": "blink-ripgrep.nvim",
@@ -3136,11 +3136,11 @@
             "id": 836015641,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-16T00:59:14Z",
+            "last_commit": "2026-11-29T10:32:55Z",
             "open_issues": 113,
             "owner": "saghen",
             "repo": "blink.cmp",
-            "stars": 6691,
+            "stars": 6694,
             "topics": [
               "neovim",
               "neovim-lua-plugin",
@@ -3301,11 +3301,11 @@
             "id": 842586148,
             "language": "Lua",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T19:11:45Z",
+            "last_commit": "2026-11-29T12:20:49Z",
             "open_issues": 40,
             "owner": "avante-corp",
             "repo": "avante.nvim",
-            "stars": 18210,
+            "stars": 18215,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -3322,11 +3322,11 @@
             "id": 736363011,
             "language": "Lua",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T15:56:18Z",
-            "open_issues": 23,
+            "last_commit": "2026-11-29T10:33:38Z",
+            "open_issues": 20,
             "owner": "olimorris",
             "repo": "codecompanion.nvim",
-            "stars": 6961,
+            "stars": 6960,
             "topics": [
               "acp",
               "agent",
@@ -3388,10 +3388,10 @@
             "language": "Lua",
             "license": "MIT",
             "last_commit": "2026-10-30T15:48:07Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "nickjvandyke",
             "repo": "opencode.nvim",
-            "stars": 3925,
+            "stars": 3927,
             "topics": [
               "ai",
               "ai-agents",
@@ -3423,7 +3423,7 @@
             "open_issues": 27,
             "owner": "CopilotC-Nvim",
             "repo": "CopilotChat.nvim",
-            "stars": 3645,
+            "stars": 3646,
             "topics": [
               "copilot",
               "copilot-chat",
@@ -3447,11 +3447,11 @@
             "id": 1300173275,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T20:45:38Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T19:46:03Z",
+            "open_issues": 3,
             "owner": "vshulcz",
             "repo": "deja-vu",
-            "stars": 1692,
+            "stars": 1698,
             "topics": [
               "agent-memory",
               "claude-code",
@@ -3604,7 +3604,7 @@
             "open_issues": 19,
             "owner": "Davidyz",
             "repo": "VectorCode",
-            "stars": 875,
+            "stars": 874,
             "topics": [
               "embeddings",
               "mcp",
@@ -3632,7 +3632,7 @@
             "open_issues": 12,
             "owner": "carlos-algms",
             "repo": "agentic.nvim",
-            "stars": 669,
+            "stars": 670,
             "topics": [
               "acp",
               "ai",
@@ -3906,7 +3906,7 @@
             "open_issues": 5,
             "owner": "cursortab",
             "repo": "cursortab.nvim",
-            "stars": 267,
+            "stars": 268,
             "topics": [
               "cursor-prediction",
               "edit-completion",
@@ -3955,7 +3955,7 @@
             "open_issues": 2,
             "owner": "milanglacier",
             "repo": "yarepl.nvim",
-            "stars": 253,
+            "stars": 252,
             "topics": [
               "neovim",
               "neovim-lua",
@@ -4368,7 +4368,7 @@
             "id": 1147921128,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T01:21:14Z",
+            "last_commit": "2026-11-29T03:48:19Z",
             "open_issues": 1,
             "owner": "wsdjeg",
             "repo": "chat.nvim",
@@ -4997,11 +4997,11 @@
             "id": 325645198,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-23T17:46:46Z",
-            "open_issues": 42,
+            "last_commit": "2026-11-29T05:12:12Z",
+            "open_issues": 40,
             "owner": "Julian",
             "repo": "lean.nvim",
-            "stars": 641,
+            "stars": 642,
             "topics": [
               "lean",
               "lean4",
@@ -6044,7 +6044,7 @@
             "id": 1407310727,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:58:51Z",
+            "last_commit": "2026-11-28T22:57:29Z",
             "open_issues": 0,
             "owner": "upyesp",
             "repo": "epher.nvim",
@@ -6566,31 +6566,6 @@
             },
             {
               "node_type": "item",
-              "title": "lima1909/resty.nvim",
-              "description": "Fast and easy-to-use HTTP-Rest-Client.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A fast and easy-to-use HTTP-Rest-Client plugin for Neovim, completely written in LUA.",
-                "homepage": null,
-                "id": 795865698,
-                "language": "Lua",
-                "license": "MIT",
-                "last_commit": "2026-04-27T15:24:54Z",
-                "open_issues": 2,
-                "owner": "lima1909",
-                "repo": "resty.nvim",
-                "stars": 54,
-                "topics": [
-                  "http-client",
-                  "lua",
-                  "neovim-plugin"
-                ]
-              },
-              "first_seen": "2026-08-28T23:08:20.523Z"
-            },
-            {
-              "node_type": "item",
               "title": "mistweaverco/kulala.nvim",
               "description": "A minimal HTTP-client interface.",
               "children": [],
@@ -6605,7 +6580,7 @@
                 "open_issues": 2,
                 "owner": "dont-be-evil-company",
                 "repo": "kulala.nvim",
-                "stars": 54,
+                "stars": 55,
                 "topics": [
                   "cli",
                   "curl",
@@ -6630,6 +6605,31 @@
                 ]
               },
               "first_seen": "2026-09-30T18:30:55.901Z"
+            },
+            {
+              "node_type": "item",
+              "title": "lima1909/resty.nvim",
+              "description": "Fast and easy-to-use HTTP-Rest-Client.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A fast and easy-to-use HTTP-Rest-Client plugin for Neovim, completely written in LUA.",
+                "homepage": null,
+                "id": 795865698,
+                "language": "Lua",
+                "license": "MIT",
+                "last_commit": "2026-04-27T15:24:54Z",
+                "open_issues": 2,
+                "owner": "lima1909",
+                "repo": "resty.nvim",
+                "stars": 54,
+                "topics": [
+                  "http-client",
+                  "lua",
+                  "neovim-plugin"
+                ]
+              },
+              "first_seen": "2026-08-28T23:08:20.523Z"
             },
             {
               "node_type": "item",
@@ -6997,7 +6997,7 @@
                 "open_issues": 16,
                 "owner": "MeanderingProgrammer",
                 "repo": "render-markdown.nvim",
-                "stars": 5290,
+                "stars": 5294,
                 "topics": [
                   "lua",
                   "markdown",
@@ -7097,8 +7097,8 @@
                 "id": 394350304,
                 "language": "CSS",
                 "license": "MIT",
-                "last_commit": "2026-11-28T12:50:12Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-29T15:00:48Z",
+                "open_issues": 6,
                 "owner": "kdheepak",
                 "repo": "panvimdoc",
                 "stars": 325,
@@ -7368,7 +7368,7 @@
                 "open_issues": 5,
                 "owner": "Kicamon",
                 "repo": "markdown-table-mode.nvim",
-                "stars": 109,
+                "stars": 110,
                 "topics": [
                   "markdown",
                   "nvim",
@@ -7865,8 +7865,8 @@
                 "id": 1282240897,
                 "language": "Lua",
                 "license": "MIT",
-                "last_commit": "2026-07-01T09:07:45Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-29T01:28:45Z",
+                "open_issues": 1,
                 "owner": "Kepler2024",
                 "repo": "iterm-preview.nvim",
                 "stars": 11,
@@ -8336,11 +8336,11 @@
             "id": 256786531,
             "language": "Tree-sitter Query",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T15:48:57Z",
+            "last_commit": "2026-11-29T11:07:37Z",
             "open_issues": 268,
             "owner": "nvim-treesitter",
             "repo": "nvim-treesitter",
-            "stars": 14614,
+            "stars": 14616,
             "topics": [
               "neovim",
               "nvim-treesitter",
@@ -8365,7 +8365,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -8446,7 +8446,7 @@
             "open_issues": 14,
             "owner": "romus204",
             "repo": "tree-sitter-manager.nvim",
-            "stars": 882,
+            "stars": 883,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -8749,7 +8749,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -8775,7 +8775,7 @@
             "open_issues": 139,
             "owner": "L3MON4D3",
             "repo": "LuaSnip",
-            "stars": 4470,
+            "stars": 4475,
             "topics": [
               "lua",
               "neovim",
@@ -9562,7 +9562,7 @@
             "open_issues": 3,
             "owner": "heilgar",
             "repo": "bookmarks.nvim",
-            "stars": 29,
+            "stars": 30,
             "topics": [
               "bookmarks",
               "bookmarks-manager",
@@ -9815,7 +9815,7 @@
             "open_issues": 11,
             "owner": "kevinhwang91",
             "repo": "nvim-hlslens",
-            "stars": 929,
+            "stars": 930,
             "topics": [
               "lua",
               "neovim",
@@ -9863,7 +9863,7 @@
             "open_issues": 2,
             "owner": "chrisgrieser",
             "repo": "nvim-rip-substitute",
-            "stars": 323,
+            "stars": 324,
             "topics": [
               "neovim-plugin",
               "nvim-plugin",
@@ -10337,7 +10337,7 @@
             "open_issues": 467,
             "owner": "nvim-telescope",
             "repo": "telescope.nvim",
-            "stars": 19922,
+            "stars": 19932,
             "topics": [
               "lua",
               "neovim",
@@ -10364,7 +10364,7 @@
             "open_issues": 95,
             "owner": "dmtrKovalenko",
             "repo": "fff",
-            "stars": 11289,
+            "stars": 11287,
             "topics": [
               "bun",
               "fff",
@@ -10397,7 +10397,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -10423,7 +10423,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -10449,7 +10449,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -10475,7 +10475,7 @@
             "open_issues": 168,
             "owner": "folke",
             "repo": "snacks.nvim",
-            "stars": 8242,
+            "stars": 8244,
             "topics": [
               "neovim-plugin"
             ]
@@ -10498,7 +10498,7 @@
             "open_issues": 9,
             "owner": "ibhagwan",
             "repo": "fzf-lua",
-            "stars": 4504,
+            "stars": 4505,
             "topics": [
               "fzf",
               "lua",
@@ -10827,7 +10827,7 @@
             "id": 1079372502,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-22T19:00:33Z",
+            "last_commit": "2026-11-29T19:10:35Z",
             "open_issues": 0,
             "owner": "Irdis",
             "repo": "swimd",
@@ -10861,7 +10861,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -10887,7 +10887,7 @@
             "open_issues": 109,
             "owner": "nvim-tree",
             "repo": "nvim-tree.lua",
-            "stars": 8697,
+            "stars": 8698,
             "topics": [
               "file-explorer",
               "lua",
@@ -10912,7 +10912,7 @@
             "open_issues": 168,
             "owner": "stevearc",
             "repo": "oil.nvim",
-            "stars": 7041,
+            "stars": 7046,
             "topics": [
               "neovim",
               "neovim-plugin",
@@ -10938,7 +10938,7 @@
             "open_issues": 182,
             "owner": "nvim-neo-tree",
             "repo": "neo-tree.nvim",
-            "stars": 5668,
+            "stars": 5669,
             "topics": [
               "file-explorer",
               "lua",
@@ -10960,7 +10960,7 @@
             "id": 763068884,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-28T08:49:03Z",
+            "last_commit": "2026-11-29T18:35:03Z",
             "open_issues": 4,
             "owner": "mikavilpas",
             "repo": "yazi.nvim",
@@ -10986,7 +10986,7 @@
             "id": 278033950,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T05:30:53Z",
+            "last_commit": "2026-11-29T04:37:41Z",
             "open_issues": 93,
             "owner": "ms-jpq",
             "repo": "chadtree",
@@ -11516,7 +11516,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -11624,8 +11624,8 @@
             "id": 821934955,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-25T19:28:01Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-29T04:08:16Z",
+            "open_issues": 2,
             "owner": "DrKJeff16",
             "repo": "project.nvim",
             "stars": 204,
@@ -12307,7 +12307,7 @@
             "open_issues": 0,
             "owner": "axkirillov",
             "repo": "hbac.nvim",
-            "stars": 224,
+            "stars": 223,
             "topics": [
               "neovim",
               "neovim-plugin"
@@ -12457,7 +12457,7 @@
             "open_issues": 4,
             "owner": "francescarpi",
             "repo": "buffon.nvim",
-            "stars": 34,
+            "stars": 35,
             "topics": [
               "buffers",
               "navigation",
@@ -12659,7 +12659,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -12933,7 +12933,7 @@
             "open_issues": 0,
             "owner": "rachartier",
             "repo": "tiny-devicons-auto-colors.nvim",
-            "stars": 135,
+            "stars": 134,
             "topics": [
               "neovim-plugin"
             ]
@@ -13127,11 +13127,11 @@
             "id": 358671583,
             "language": "Lua",
             "license": "Apache-2.0",
-            "last_commit": "2026-03-24T15:25:11Z",
+            "last_commit": "2026-11-29T14:04:40Z",
             "open_issues": 25,
             "owner": "folke",
             "repo": "tokyonight.nvim",
-            "stars": 8309,
+            "stars": 8316,
             "topics": [
               "alacritty",
               "alacritty-colorscheme",
@@ -13169,7 +13169,7 @@
             "open_issues": 6,
             "owner": "sainnhe",
             "repo": "everforest",
-            "stars": 4289,
+            "stars": 4291,
             "topics": [
               "airline",
               "color-scheme",
@@ -13196,7 +13196,7 @@
             "open_issues": 9,
             "owner": "sainnhe",
             "repo": "gruvbox-material",
-            "stars": 2671,
+            "stars": 2674,
             "topics": [
               "airline",
               "color",
@@ -13225,7 +13225,7 @@
             "open_issues": 29,
             "owner": "projekt0n",
             "repo": "github-nvim-theme",
-            "stars": 2476,
+            "stars": 2477,
             "topics": [
               "colorscheme",
               "github",
@@ -13282,7 +13282,7 @@
             "open_issues": 1,
             "owner": "sainnhe",
             "repo": "sonokai",
-            "stars": 1952,
+            "stars": 1951,
             "topics": [
               "airline",
               "lightline",
@@ -13442,11 +13442,11 @@
             "id": 591705576,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:54:49Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-29T12:05:34Z",
+            "open_issues": 3,
             "owner": "AlexvZyl",
             "repo": "nordic.nvim",
-            "stars": 1080,
+            "stars": 1082,
             "topics": [
               "colorscheme",
               "lua",
@@ -13553,11 +13553,11 @@
             "id": 368842448,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-09-03T05:38:12Z",
-            "open_issues": 53,
+            "last_commit": "2026-11-29T06:43:35Z",
+            "open_issues": 51,
             "owner": "Mofiqul",
             "repo": "vscode.nvim",
-            "stars": 1001,
+            "stars": 1002,
             "topics": [
               "codedark",
               "color-scheme",
@@ -13654,7 +13654,7 @@
             "open_issues": 12,
             "owner": "fenetikm",
             "repo": "falcon",
-            "stars": 851,
+            "stars": 852,
             "topics": [
               "colour-scheme",
               "exa",
@@ -13708,7 +13708,7 @@
             "id": 690944870,
             "language": "Lua",
             "license": "EUPL-1.2",
-            "last_commit": "2026-09-01T18:48:19Z",
+            "last_commit": "2026-11-29T17:29:10Z",
             "open_issues": 0,
             "owner": "evergardentheme",
             "repo": "nvim",
@@ -13891,7 +13891,7 @@
             "open_issues": 0,
             "owner": "ThorstenRhau",
             "repo": "token",
-            "stars": 320,
+            "stars": 321,
             "topics": [
               "bat-theme",
               "blink-cmp",
@@ -14996,7 +14996,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -15057,7 +15057,7 @@
             "open_issues": 92,
             "owner": "rebelot",
             "repo": "kanagawa.nvim",
-            "stars": 6462,
+            "stars": 6464,
             "topics": [
               "lsp",
               "lua",
@@ -15188,7 +15188,7 @@
             "open_issues": 21,
             "owner": "zenbones-theme",
             "repo": "zenbones.nvim",
-            "stars": 1166,
+            "stars": 1167,
             "topics": [
               "alacritty-colorscheme",
               "alacritty-theme",
@@ -15557,7 +15557,7 @@
             "open_issues": 0,
             "owner": "miikanissi",
             "repo": "modus-themes.nvim",
-            "stars": 452,
+            "stars": 453,
             "topics": [
               "accessibility",
               "neovim",
@@ -15619,7 +15619,7 @@
             "open_issues": 2,
             "owner": "thesimonho",
             "repo": "kanagawa-paper",
-            "stars": 410,
+            "stars": 411,
             "topics": [
               "color-scheme",
               "ghostty-theme",
@@ -16753,7 +16753,7 @@
             "open_issues": 3,
             "owner": "calind",
             "repo": "selenized.nvim",
-            "stars": 32,
+            "stars": 33,
             "topics": [
               "neovim",
               "neovim-theme",
@@ -17109,7 +17109,7 @@
             "id": 1433183453,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-07T23:11:14Z",
+            "last_commit": "2026-11-29T11:46:23Z",
             "open_issues": 0,
             "owner": "kryptamine",
             "repo": "gruber-darker-renaissance",
@@ -17587,7 +17587,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -17613,7 +17613,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -17639,7 +17639,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -17713,7 +17713,7 @@
                 "open_issues": 2,
                 "owner": "RRethy",
                 "repo": "base16-nvim",
-                "stars": 658,
+                "stars": 659,
                 "topics": [
                   "base16",
                   "nvim"
@@ -17849,7 +17849,7 @@
                 "open_issues": 0,
                 "owner": "Malick-Tammal",
                 "repo": "chroma.nvim",
-                "stars": 62,
+                "stars": 69,
                 "topics": [
                   "lua",
                   "neovim",
@@ -17880,7 +17880,7 @@
                 "open_issues": 1,
                 "owner": "Senal-D-A-Gunaratna",
                 "repo": "matugen.nvim",
-                "stars": 32,
+                "stars": 33,
                 "topics": [
                   "colorscheme",
                   "lua",
@@ -17957,6 +17957,36 @@
                 ]
               },
               "first_seen": "2026-08-28T23:08:20.523Z"
+            },
+            {
+              "node_type": "item",
+              "title": "j4flmao/themeforge_nvim",
+              "description": "Visual theme workbench to preview, blend, and tune editor colors without editing config files.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A visual Neovim theme workbench for previewing, blending, and tuning editor colors without editing config files.",
+                "homepage": null,
+                "id": 1206605976,
+                "language": "Lua",
+                "license": "MIT",
+                "last_commit": "2026-11-26T08:33:32Z",
+                "open_issues": 0,
+                "owner": "j4flmao",
+                "repo": "themeforge_nvim",
+                "stars": 3,
+                "topics": [
+                  "colorscheme",
+                  "lua",
+                  "neovim",
+                  "neovim-plugin",
+                  "terminal",
+                  "themes",
+                  "tui",
+                  "vim"
+                ]
+              },
+              "first_seen": "2026-11-29T21:24:42.565Z"
             }
           ],
           "description": null,
@@ -18002,7 +18032,7 @@
                 "open_issues": 21,
                 "owner": "zaldih",
                 "repo": "themery.nvim",
-                "stars": 382,
+                "stars": 383,
                 "topics": [
                   "colorscheme",
                   "live-preview",
@@ -18256,6 +18286,33 @@
                 ]
               },
               "first_seen": "2026-08-28T23:08:20.523Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Christian-SC26/rex-theme.nvim",
+              "description": "Two-way colorscheme sync with the Rex terminal on macOS, with separate dark and light themes and every Rex theme available as a colorscheme.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Neovim ↔ Rex theme sync: every Rex theme as a colorscheme, every colorscheme in Rex, separate dark/light slots",
+                "homepage": null,
+                "id": 1466546945,
+                "language": "Lua",
+                "license": "MIT",
+                "last_commit": "2026-11-21T13:51:11Z",
+                "open_issues": 0,
+                "owner": "Christian-SC26",
+                "repo": "rex-theme.nvim",
+                "stars": 2,
+                "topics": [
+                  "colorscheme",
+                  "macos",
+                  "neovim",
+                  "neovim-plugin",
+                  "rex"
+                ]
+              },
+              "first_seen": "2026-11-29T21:24:42.565Z"
             }
           ],
           "description": null,
@@ -18284,7 +18341,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -18310,7 +18367,7 @@
             "open_issues": 32,
             "owner": "SmiteshP",
             "repo": "nvim-navic",
-            "stars": 1681,
+            "stars": 1680,
             "topics": [
               "document-symbols",
               "language-server-protocol",
@@ -18458,7 +18515,7 @@
             "open_issues": 0,
             "owner": "Bekaboo",
             "repo": "deadcolumn.nvim",
-            "stars": 350,
+            "stars": 351,
             "topics": [
               "colorcolumn",
               "lua",
@@ -18634,7 +18691,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -18660,7 +18717,7 @@
                 "open_issues": 270,
                 "owner": "nvim-lualine",
                 "repo": "lualine.nvim",
-                "stars": 8201,
+                "stars": 8204,
                 "topics": [
                   "lua",
                   "lualine",
@@ -19135,7 +19192,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -19189,7 +19246,7 @@
                 "open_issues": 36,
                 "owner": "romgrk",
                 "repo": "barbar.nvim",
-                "stars": 2730,
+                "stars": 2732,
                 "topics": [
                   "neovim",
                   "neovim-plugin",
@@ -19406,7 +19463,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -19549,7 +19606,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -19873,7 +19930,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -19899,7 +19956,7 @@
             "open_issues": 15,
             "owner": "nvim-tree",
             "repo": "nvim-web-devicons",
-            "stars": 2738,
+            "stars": 2739,
             "topics": [
               "icons",
               "lua",
@@ -20020,7 +20077,7 @@
             "language": "Lua",
             "license": "MIT",
             "last_commit": "2026-09-04T21:04:46Z",
-            "open_issues": 74,
+            "open_issues": 76,
             "owner": "3rd",
             "repo": "image.nvim",
             "stars": 2118,
@@ -20089,7 +20146,7 @@
             "open_issues": 0,
             "owner": "vyfor",
             "repo": "cord.nvim",
-            "stars": 733,
+            "stars": 734,
             "topics": [
               "cord",
               "cord-nvim",
@@ -20535,7 +20592,7 @@
             "open_issues": 143,
             "owner": "nvim-orgmode",
             "repo": "orgmode",
-            "stars": 3949,
+            "stars": 3950,
             "topics": [
               "neovim",
               "neovim-lua",
@@ -20562,11 +20619,11 @@
             "id": 940722606,
             "language": "Lua",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T17:19:06Z",
+            "last_commit": "2026-11-29T17:15:47Z",
             "open_issues": 42,
             "owner": "obsidian-nvim",
             "repo": "obsidian.nvim",
-            "stars": 2258,
+            "stars": 2259,
             "topics": [
               "lua",
               "neovim",
@@ -20861,8 +20918,8 @@
             "id": 1384555444,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:02:35Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-29T21:09:35Z",
+            "open_issues": 1,
             "owner": "xheisenbugx",
             "repo": "org.nvim",
             "stars": 147,
@@ -21068,6 +21125,39 @@
         },
         {
           "node_type": "item",
+          "title": "iwe-org/iwe.nvim",
+          "description": "Integration with , an LSP designed for Markdown-based knowledge management and note-taking workflows.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Neovim plugin for IWE — markdown notes with LSP: search, backlinks, extract/inline refactoring, knowledge-graph navigation",
+            "homepage": null,
+            "id": 934175153,
+            "language": "Lua",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-11T18:13:42Z",
+            "open_issues": 0,
+            "owner": "iwe-org",
+            "repo": "iwe.nvim",
+            "stars": 55,
+            "topics": [
+              "iwe",
+              "knowledge-graph",
+              "lsp",
+              "markdown",
+              "neovim",
+              "neovim-plugin",
+              "note-taking",
+              "nvim",
+              "nvim-plugin",
+              "pkm",
+              "plugin"
+            ]
+          },
+          "first_seen": "2026-08-28T23:08:20.523Z"
+        },
+        {
+          "node_type": "item",
           "title": "ymic9963/mdnotes.nvim",
           "description": "Simple, improved, and extensible Markdown note taking.",
           "children": [],
@@ -21088,39 +21178,6 @@
               "markdown",
               "neovim",
               "neovim-plugin"
-            ]
-          },
-          "first_seen": "2026-08-28T23:08:20.523Z"
-        },
-        {
-          "node_type": "item",
-          "title": "iwe-org/iwe.nvim",
-          "description": "Integration with , an LSP designed for Markdown-based knowledge management and note-taking workflows.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Neovim plugin for IWE — markdown notes with LSP: search, backlinks, extract/inline refactoring, knowledge-graph navigation",
-            "homepage": null,
-            "id": 934175153,
-            "language": "Lua",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-11T18:13:42Z",
-            "open_issues": 0,
-            "owner": "iwe-org",
-            "repo": "iwe.nvim",
-            "stars": 54,
-            "topics": [
-              "iwe",
-              "knowledge-graph",
-              "lsp",
-              "markdown",
-              "neovim",
-              "neovim-plugin",
-              "note-taking",
-              "nvim",
-              "nvim-plugin",
-              "pkm",
-              "plugin"
             ]
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -21307,6 +21364,31 @@
         },
         {
           "node_type": "item",
+          "title": "athar-qadri/scratchpad.nvim",
+          "description": "Effortlessly manage scratchpads within your favorite editor.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Effortlessly manage scratchpads in Neovim ",
+            "homepage": null,
+            "id": 910584245,
+            "language": "Lua",
+            "license": "MIT",
+            "last_commit": "2025-03-09T13:51:57Z",
+            "open_issues": 0,
+            "owner": "athar-qadri",
+            "repo": "scratchpad.nvim",
+            "stars": 16,
+            "topics": [
+              "lua",
+              "neovim",
+              "plugin"
+            ]
+          },
+          "first_seen": "2026-08-28T23:08:20.523Z"
+        },
+        {
+          "node_type": "item",
           "title": "flashcodes-themayankjha/Fknotes.nvim",
           "description": "Take notes, TODOs from anywhere inside your project, search all TODOs, get reminders and more.",
           "children": [],
@@ -21327,31 +21409,6 @@
               "fkvim",
               "neovim",
               "neovim-plugin"
-            ]
-          },
-          "first_seen": "2026-08-28T23:08:20.523Z"
-        },
-        {
-          "node_type": "item",
-          "title": "athar-qadri/scratchpad.nvim",
-          "description": "Effortlessly manage scratchpads within your favorite editor.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Effortlessly manage scratchpads in Neovim ",
-            "homepage": null,
-            "id": 910584245,
-            "language": "Lua",
-            "license": "MIT",
-            "last_commit": "2025-03-09T13:51:57Z",
-            "open_issues": 0,
-            "owner": "athar-qadri",
-            "repo": "scratchpad.nvim",
-            "stars": 15,
-            "topics": [
-              "lua",
-              "neovim",
-              "plugin"
             ]
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -21558,7 +21615,7 @@
             "open_issues": 28,
             "owner": "mistricky",
             "repo": "codesnap.nvim",
-            "stars": 923,
+            "stars": 924,
             "topics": [
               "code-snapshot",
               "graphics",
@@ -23317,7 +23374,7 @@
                 "open_issues": 17,
                 "owner": "hat0uma",
                 "repo": "csvview.nvim",
-                "stars": 715,
+                "stars": 716,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:08:20.523Z"
@@ -23425,7 +23482,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -23451,7 +23508,7 @@
             "open_issues": 11,
             "owner": "sphamba",
             "repo": "smear-cursor.nvim",
-            "stars": 2089,
+            "stars": 2090,
             "topics": [
               "animation",
               "cursor",
@@ -23483,7 +23540,7 @@
             "open_issues": 1,
             "owner": "rachartier",
             "repo": "tiny-glimmer.nvim",
-            "stars": 438,
+            "stars": 439,
             "topics": [
               "neovim",
               "neovim-plugin",
@@ -23530,7 +23587,7 @@
             "open_issues": 1,
             "owner": "y3owk1n",
             "repo": "undo-glow.nvim",
-            "stars": 110,
+            "stars": 111,
             "topics": [
               "neovim",
               "neovim-highlight",
@@ -23559,7 +23616,7 @@
             "open_issues": 2,
             "owner": "josstei",
             "repo": "whisk.nvim",
-            "stars": 61,
+            "stars": 62,
             "topics": [
               "animation",
               "cursor-animation",
@@ -23647,7 +23704,7 @@
             "open_issues": 94,
             "owner": "akinsho",
             "repo": "toggleterm.nvim",
-            "stars": 5622,
+            "stars": 5624,
             "topics": [
               "lua",
               "neovim",
@@ -23994,7 +24051,7 @@
             "open_issues": 0,
             "owner": "waiting-for-dev",
             "repo": "ergoterm.nvim",
-            "stars": 107,
+            "stars": 108,
             "topics": [
               "neovim-plugin",
               "nvim",
@@ -24552,7 +24609,7 @@
             "open_issues": 33,
             "owner": "mfussenegger",
             "repo": "nvim-dap",
-            "stars": 7321,
+            "stars": 7320,
             "topics": [
               "debug-adapter-protocol",
               "debugger",
@@ -24578,7 +24635,7 @@
             "open_issues": 114,
             "owner": "rcarriga",
             "repo": "nvim-dap-ui",
-            "stars": 3395,
+            "stars": 3394,
             "topics": [
               "debugging",
               "lua",
@@ -24601,11 +24658,11 @@
             "id": 882182565,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-19T01:15:19Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-29T18:22:37Z",
+            "open_issues": 7,
             "owner": "igorlfs",
             "repo": "nvim-dap-view",
-            "stars": 1092,
+            "stars": 1094,
             "topics": [
               "debugging",
               "lua",
@@ -24633,7 +24690,7 @@
             "open_issues": 15,
             "owner": "theHamsta",
             "repo": "nvim-dap-virtual-text",
-            "stars": 1086,
+            "stars": 1085,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -25499,7 +25556,7 @@
             "open_issues": 46,
             "owner": "benlubas",
             "repo": "molten-nvim",
-            "stars": 1250,
+            "stars": 1251,
             "topics": [
               "code-runner",
               "jupyter",
@@ -25660,7 +25717,7 @@
             "open_issues": 2,
             "owner": "milanglacier",
             "repo": "yarepl.nvim",
-            "stars": 253,
+            "stars": 252,
             "topics": [
               "neovim",
               "neovim-lua",
@@ -25940,6 +25997,35 @@
         },
         {
           "node_type": "item",
+          "title": "wurli/jet.nvim",
+          "description": "A LSP-enabled, extensible Jupyter client that just works.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Jupyter kernel supervisor for Neovim, built on top of Jet ✈️",
+            "homepage": null,
+            "id": 1301632136,
+            "language": "Lua",
+            "license": "MIT",
+            "last_commit": "2026-11-25T21:27:07Z",
+            "open_issues": 1,
+            "owner": "wurli",
+            "repo": "jet.nvim",
+            "stars": 40,
+            "topics": [
+              "code-runner",
+              "jupyter",
+              "lua",
+              "neovim",
+              "neovim-plugin",
+              "nvim",
+              "nvim-plugin"
+            ]
+          },
+          "first_seen": "2026-09-12T16:25:08.590Z"
+        },
+        {
+          "node_type": "item",
           "title": "chrisgrieser/nvim-justice",
           "description": "Lightweight integration of the task runner.",
           "children": [],
@@ -25964,35 +26050,6 @@
             ]
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
-        },
-        {
-          "node_type": "item",
-          "title": "wurli/jet.nvim",
-          "description": "A LSP-enabled, extensible Jupyter client that just works.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A Jupyter kernel supervisor for Neovim, built on top of Jet ✈️",
-            "homepage": null,
-            "id": 1301632136,
-            "language": "Lua",
-            "license": "MIT",
-            "last_commit": "2026-11-25T21:27:07Z",
-            "open_issues": 1,
-            "owner": "wurli",
-            "repo": "jet.nvim",
-            "stars": 39,
-            "topics": [
-              "code-runner",
-              "jupyter",
-              "lua",
-              "neovim",
-              "neovim-plugin",
-              "nvim",
-              "nvim-plugin"
-            ]
-          },
-          "first_seen": "2026-09-12T16:25:08.590Z"
         },
         {
           "node_type": "item",
@@ -26536,7 +26593,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -26562,7 +26619,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -26588,7 +26645,7 @@
             "open_issues": 159,
             "owner": "nvim-lua",
             "repo": "plenary.nvim",
-            "stars": 3559,
+            "stars": 3564,
             "topics": [
               "lua",
               "neovim"
@@ -26640,7 +26697,7 @@
             "open_issues": 10,
             "owner": "folke",
             "repo": "lazydev.nvim",
-            "stars": 1589,
+            "stars": 1590,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -26754,7 +26811,7 @@
             "id": 739403882,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-22T06:16:53Z",
+            "last_commit": "2026-11-29T06:56:52Z",
             "open_issues": 0,
             "owner": "lumen-oss",
             "repo": "lz.n",
@@ -27053,7 +27110,7 @@
             "id": 588524825,
             "language": "Lua",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T15:31:02Z",
+            "last_commit": "2026-11-29T14:30:46Z",
             "open_issues": 7,
             "owner": "lumen-oss",
             "repo": "luarocks-tag-release",
@@ -27273,7 +27330,7 @@
             "open_issues": 89,
             "owner": "Olical",
             "repo": "conjure",
-            "stars": 2156,
+            "stars": 2157,
             "topics": [
               "cider",
               "clojure",
@@ -27501,7 +27558,7 @@
             "id": 391740224,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-09-02T06:51:36Z",
+            "last_commit": "2026-11-29T10:35:10Z",
             "open_issues": 0,
             "owner": "vuki656",
             "repo": "package-info.nvim",
@@ -27808,7 +27865,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -27834,7 +27891,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -27860,7 +27917,7 @@
             "open_issues": 34,
             "owner": "lewis6991",
             "repo": "gitsigns.nvim",
-            "stars": 7246,
+            "stars": 7258,
             "topics": [
               "git",
               "lua",
@@ -27936,10 +27993,10 @@
             "language": "Lua",
             "license": "MIT",
             "last_commit": "2026-11-13T21:26:50Z",
-            "open_issues": 95,
+            "open_issues": 96,
             "owner": "esmuellert",
             "repo": "codediff.nvim",
-            "stars": 1644,
+            "stars": 1645,
             "topics": [
               "c",
               "diff",
@@ -28077,11 +28134,11 @@
             "id": 909500423,
             "language": "Lua",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T20:10:49Z",
-            "open_issues": 19,
+            "last_commit": "2026-11-29T14:43:05Z",
+            "open_issues": 15,
             "owner": "dlyongemallo",
             "repo": "diffview-plus.nvim",
-            "stars": 391,
+            "stars": 392,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -29183,8 +29240,8 @@
                 "id": 1158403516,
                 "language": "Lua",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-04T15:06:43Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-29T07:01:37Z",
+                "open_issues": 0,
                 "owner": "gh-tui-tools",
                 "repo": "gh-review.nvim",
                 "stars": 30,
@@ -29348,7 +29405,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -29374,7 +29431,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -29400,7 +29457,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -30196,7 +30253,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -30222,7 +30279,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -30248,7 +30305,7 @@
             "open_issues": 44,
             "owner": "folke",
             "repo": "which-key.nvim",
-            "stars": 7388,
+            "stars": 7399,
             "topics": [
               "lua",
               "neovim",
@@ -30744,7 +30801,7 @@
             "open_issues": 12,
             "owner": "karb94",
             "repo": "neoscroll.nvim",
-            "stars": 2089,
+            "stars": 2090,
             "topics": [
               "lua",
               "neovim",
@@ -30874,7 +30931,7 @@
             "open_issues": 0,
             "owner": "LFSCamargo",
             "repo": "macscroll.nvim",
-            "stars": 1,
+            "stars": 2,
             "topics": [
               "lua",
               "macos",
@@ -30907,7 +30964,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -31111,7 +31168,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -31137,7 +31194,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -31163,7 +31220,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -31189,7 +31246,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -31215,7 +31272,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -31241,7 +31298,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -31267,7 +31324,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -31293,7 +31350,7 @@
             "open_issues": 18,
             "owner": "windwp",
             "repo": "nvim-autopairs",
-            "stars": 4108,
+            "stars": 4109,
             "topics": [
               "autopairs",
               "lua",
@@ -31421,7 +31478,7 @@
             "open_issues": 7,
             "owner": "Wansmer",
             "repo": "treesj",
-            "stars": 1364,
+            "stars": 1365,
             "topics": [
               "neovim",
               "neovim-plugin",
@@ -31694,7 +31751,7 @@
             "open_issues": 13,
             "owner": "m4xshen",
             "repo": "autoclose.nvim",
-            "stars": 651,
+            "stars": 650,
             "topics": [
               "autoclose",
               "autopair",
@@ -31830,7 +31887,7 @@
             "open_issues": 1,
             "owner": "brenton-leighton",
             "repo": "multiple-cursors.nvim",
-            "stars": 429,
+            "stars": 428,
             "topics": [
               "multicursor",
               "neovim",
@@ -31905,7 +31962,7 @@
             "open_issues": 13,
             "owner": "keaising",
             "repo": "im-select.nvim",
-            "stars": 368,
+            "stars": 367,
             "topics": [
               "neovim",
               "neovim-lua-plugin",
@@ -31984,32 +32041,6 @@
         },
         {
           "node_type": "item",
-          "title": "tomiis4/hypersonic.nvim",
-          "description": "Provides explanation for RegExp.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A Neovim plugin that provides an explanation for regular expressions.",
-            "homepage": null,
-            "id": 593284732,
-            "language": "Lua",
-            "license": "Apache-2.0",
-            "last_commit": "2024-08-11T17:31:34Z",
-            "open_issues": 3,
-            "owner": "tomiis4",
-            "repo": "hypersonic.nvim",
-            "stars": 234,
-            "topics": [
-              "awesome-neovim",
-              "lua",
-              "neovim",
-              "regex"
-            ]
-          },
-          "first_seen": "2026-08-28T23:08:20.523Z"
-        },
-        {
-          "node_type": "item",
           "title": "gbprod/cutlass.nvim",
           "description": "Plugin that adds a 'cut' operation separate from 'delete'.",
           "children": [],
@@ -32030,6 +32061,32 @@
               "neovim-plugin",
               "nvim",
               "nvim-plugin"
+            ]
+          },
+          "first_seen": "2026-08-28T23:08:20.523Z"
+        },
+        {
+          "node_type": "item",
+          "title": "tomiis4/hypersonic.nvim",
+          "description": "Provides explanation for RegExp.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Neovim plugin that provides an explanation for regular expressions.",
+            "homepage": null,
+            "id": 593284732,
+            "language": "Lua",
+            "license": "Apache-2.0",
+            "last_commit": "2024-08-11T17:31:34Z",
+            "open_issues": 3,
+            "owner": "tomiis4",
+            "repo": "hypersonic.nvim",
+            "stars": 233,
+            "topics": [
+              "awesome-neovim",
+              "lua",
+              "neovim",
+              "regex"
             ]
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -33249,7 +33306,7 @@
             "id": 1354418171,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-28T12:58:47Z",
+            "last_commit": "2026-11-29T13:23:11Z",
             "open_issues": 5,
             "owner": "Nagato-Yuzuru",
             "repo": "bang.nvim",
@@ -33435,7 +33492,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -33461,7 +33518,7 @@
                 "open_issues": 87,
                 "owner": "numToStr",
                 "repo": "Comment.nvim",
-                "stars": 4659,
+                "stars": 4660,
                 "topics": [
                   "comment",
                   "comment-plugin",
@@ -33493,7 +33550,7 @@
                 "open_issues": 26,
                 "owner": "folke",
                 "repo": "todo-comments.nvim",
-                "stars": 4228,
+                "stars": 4229,
                 "topics": [
                   "neovim",
                   "neovim-plugin"
@@ -33920,6 +33977,48 @@
                 ]
               },
               "first_seen": "2026-08-28T23:08:20.523Z"
+            },
+            {
+              "node_type": "item",
+              "title": "VerySpecificAccount/gliter.nvim#gliter.undotree",
+              "description": "Module of for the built-in viewer: a toggle, colors for every part of the tree, and a full-width bottom window showing the diff of each undo step.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A modular Neovim plugin suite: undotree, netrw marks, multicursors, expand-region, which-key, compilation buffer, REPL, and more. Opt-in, no deps.",
+                "homepage": "https://github.com/VerySpecificAccount/gliter.nvim/tree/main/doc",
+                "id": 1461866410,
+                "language": "Lua",
+                "license": "MIT",
+                "last_commit": "2026-11-29T06:47:45Z",
+                "open_issues": 0,
+                "owner": "VerySpecificAccount",
+                "repo": "gliter.nvim",
+                "stars": 2,
+                "topics": [
+                  "emacs",
+                  "emacs-inspired",
+                  "expand-region",
+                  "lightweight",
+                  "lua",
+                  "modular",
+                  "multicursor",
+                  "neovim",
+                  "neovim-plugin",
+                  "neovim-plugins",
+                  "netrw",
+                  "no-dependencies",
+                  "nvim",
+                  "nvim-plugin",
+                  "opt-in",
+                  "plugin-suite",
+                  "treesitter",
+                  "undotree",
+                  "vim",
+                  "which-key"
+                ]
+              },
+              "first_seen": "2026-11-29T21:24:42.565Z"
             }
           ],
           "description": null,
@@ -33973,7 +34072,7 @@
                 "open_issues": 3,
                 "owner": "chrisgrieser",
                 "repo": "nvim-origami",
-                "stars": 537,
+                "stars": 538,
                 "topics": [
                   "folding",
                   "neovim-plugin",
@@ -34180,7 +34279,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -34206,7 +34305,7 @@
             "open_issues": 109,
             "owner": "stevearc",
             "repo": "conform.nvim",
-            "stars": 5458,
+            "stars": 5466,
             "topics": [
               "neovim",
               "neovim-plugin",
@@ -34232,7 +34331,7 @@
             "open_issues": 131,
             "owner": "sbdchd",
             "repo": "neoformat",
-            "stars": 2048,
+            "stars": 2049,
             "topics": [
               "formatter",
               "neovim",
@@ -34590,7 +34689,7 @@
                 "open_issues": 38,
                 "owner": "nvim-mini",
                 "repo": "mini.nvim",
-                "stars": 9683,
+                "stars": 9686,
                 "topics": [
                   "lua",
                   "mini-nvim",
@@ -34616,7 +34715,7 @@
                 "open_issues": 26,
                 "owner": "lukas-reineke",
                 "repo": "indent-blankline.nvim",
-                "stars": 5013,
+                "stars": 5012,
                 "topics": [
                   "hacktoberfest",
                   "indentation",
@@ -34901,7 +35000,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -35036,7 +35135,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -35062,7 +35161,7 @@
             "open_issues": 17,
             "owner": "rmagatti",
             "repo": "auto-session",
-            "stars": 1869,
+            "stars": 1870,
             "topics": [
               "hacktoberfest",
               "lua",
@@ -35399,7 +35498,7 @@
             "open_issues": 11,
             "owner": "jamestthompson3",
             "repo": "nvim-remote-containers",
-            "stars": 931,
+            "stars": 932,
             "topics": [
               "docker",
               "lua",
@@ -35719,7 +35818,7 @@
             "open_issues": 6,
             "owner": "gruvw",
             "repo": "strudel.nvim",
-            "stars": 501,
+            "stars": 502,
             "topics": [
               "algorave",
               "coding",
@@ -35889,7 +35988,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -36907,14 +37006,14 @@
           "repo_info": {
             "archived": false,
             "description": "A Vim puzzle game in real Neovim: learn motions, workflows and your own init.lua, scored on keystrokes against par. Daily challenge in the browser.",
-            "homepage": "https://vimdojo.org",
+            "homepage": "https://nvimble.org",
             "id": 1423109900,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-18T22:44:48Z",
+            "last_commit": "2026-11-29T20:23:05Z",
             "open_issues": 0,
             "owner": "navasvarela",
-            "repo": "vimdojo",
+            "repo": "nvimble",
             "stars": 2,
             "topics": [
               "game",
@@ -37217,11 +37316,11 @@
             "id": 1152837085,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-22T18:37:44Z",
+            "last_commit": "2026-11-29T12:55:50Z",
             "open_issues": 21,
             "owner": "emrearmagan",
             "repo": "atlas.nvim",
-            "stars": 425,
+            "stars": 426,
             "topics": [
               "azure",
               "bitbucket",
@@ -37378,6 +37477,37 @@
           "first_seen": "2026-08-28T23:08:20.523Z"
         },
         {
+          "node_type": "item",
+          "title": "monroedean/vimcoach",
+          "description": "Buffer-aware Vim motion and editing coach.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Watches how you edit and shows shorter Vim motions in Neovim and VS Code (vscode-neovim & VSCodeVim)",
+            "homepage": "https://marketplace.visualstudio.com/items?itemName=monroedean.vimcoach",
+            "id": 1466136188,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-24T21:06:20Z",
+            "open_issues": 0,
+            "owner": "monroedean",
+            "repo": "vimcoach",
+            "stars": 2,
+            "topics": [
+              "lua",
+              "neovim",
+              "neovim-plugin",
+              "vim",
+              "vim-motions",
+              "vscode",
+              "vscode-extension",
+              "vscode-neovim",
+              "vscodevim"
+            ]
+          },
+          "first_seen": "2026-11-29T21:24:42.565Z"
+        },
+        {
           "children": [
             {
               "node_type": "item",
@@ -37498,7 +37628,7 @@
                 "id": 1127100356,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-28T00:11:44Z",
+                "last_commit": "2026-11-29T00:12:56Z",
                 "open_issues": 48,
                 "owner": "Rtarun3606k",
                 "repo": "TakaTime",
@@ -37717,7 +37847,7 @@
             "open_issues": 80,
             "owner": "kndndrj",
             "repo": "nvim-dbee",
-            "stars": 1322,
+            "stars": 1323,
             "topics": [
               "bee",
               "database",
@@ -37748,7 +37878,7 @@
             "open_issues": 1,
             "owner": "joryeugene",
             "repo": "dadbod-grip.nvim",
-            "stars": 186,
+            "stars": 187,
             "topics": [
               "ai",
               "cross-database",
@@ -37868,10 +37998,10 @@
             "language": "Lua",
             "license": "MIT",
             "last_commit": "2026-10-05T21:48:03Z",
-            "open_issues": 20,
+            "open_issues": 21,
             "owner": "nvim-lua",
             "repo": "kickstart.nvim",
-            "stars": 31732,
+            "stars": 31735,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -37892,7 +38022,7 @@
             "open_issues": 3,
             "owner": "NvChad",
             "repo": "NvChad",
-            "stars": 28566,
+            "stars": 28568,
             "topics": [
               "dotfiles",
               "hacktoberfest",
@@ -37933,7 +38063,7 @@
             "open_issues": 88,
             "owner": "LazyVim",
             "repo": "LazyVim",
-            "stars": 27937,
+            "stars": 27942,
             "topics": [
               "neovim",
               "neovim-conf",
@@ -37961,7 +38091,7 @@
             "open_issues": 33,
             "owner": "LunarVim",
             "repo": "LunarVim",
-            "stars": 19239,
+            "stars": 19238,
             "topics": [
               "formatters",
               "hacktoberfest",
@@ -38169,7 +38299,7 @@
             "open_issues": 14,
             "owner": "ldelossa",
             "repo": "nvim-ide",
-            "stars": 875,
+            "stars": 876,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:20.523Z"
@@ -38271,7 +38401,7 @@
             "open_issues": 0,
             "owner": "nvim-mini",
             "repo": "MiniMax",
-            "stars": 499,
+            "stars": 500,
             "topics": [
               "mini-nvim",
               "neovim",
@@ -38761,7 +38891,7 @@
             "id": 1207430012,
             "language": "Lua",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-14T06:17:59Z",
+            "last_commit": "2026-11-29T10:09:27Z",
             "open_issues": 0,
             "owner": "plutowang",
             "repo": "nvim.pack",
@@ -38953,10 +39083,10 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-11-23T14:57:19Z",
-                "open_issues": 11,
+                "open_issues": 12,
                 "owner": "MordechaiHadad",
                 "repo": "bob",
-                "stars": 2157,
+                "stars": 2159,
                 "topics": [
                   "command-line",
                   "hacktoberfest",
@@ -39255,7 +39385,7 @@
                 "id": 437225130,
                 "language": "Nix",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T00:40:37Z",
+                "last_commit": "2026-11-28T22:57:27Z",
                 "open_issues": 0,
                 "owner": "m15a",
                 "repo": "flake-awesome-neovim-plugins",
@@ -39346,7 +39476,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -39372,7 +39502,7 @@
             "open_issues": 38,
             "owner": "nvim-mini",
             "repo": "mini.nvim",
-            "stars": 9683,
+            "stars": 9686,
             "topics": [
               "lua",
               "mini-nvim",
@@ -39398,7 +39528,7 @@
             "open_issues": 34,
             "owner": "folke",
             "repo": "noice.nvim",
-            "stars": 5832,
+            "stars": 5834,
             "topics": [
               "neovim",
               "neovim-lua-plugin",
@@ -39711,7 +39841,7 @@
             "open_issues": 0,
             "owner": "xieyonn",
             "repo": "spinner.nvim",
-            "stars": 99,
+            "stars": 100,
             "topics": [
               "neovim",
               "neovim-lua-plugin",
@@ -39989,7 +40119,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:10:59.329Z",
+    "last_updated": "2026-11-29T21:24:42.565Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collections of awesome neovim plugins.",
@@ -39997,11 +40127,11 @@
       "id": 296702877,
       "language": "Shell",
       "license": "CC0-1.0",
-      "last_commit": "2026-11-26T18:40:17Z",
-      "open_issues": 17,
+      "last_commit": "2026-11-29T12:36:39Z",
+      "open_issues": 12,
       "owner": "rockerBOO",
       "repo": "awesome-neovim",
-      "stars": 21616,
+      "stars": 21619,
       "topics": [
         "awesome",
         "awesome-list",
@@ -40010,7 +40140,7 @@
         "nvim-lua"
       ]
     },
-    "original_repository_sha": "5b28590a6892d2b13448ef59a6b6cd45e35b8c7a",
+    "original_repository_sha": "6805c8c15fff6311c7c7287a8c41e962713f4cf1",
     "enhanced_repository": "enhansome/enhansome-neovim",
     "enhanced_repository_description": null,
     "title": "Awesome Neovim with stars"
